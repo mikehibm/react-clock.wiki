@@ -1,4 +1,5 @@
 Welcome to the react-clock wiki!
-![Structure](structure.png)
-![Screen](screen.png)
+![Screen shot](https://raw.github.com/wiki/mikehibm/react-clock/structure.png)
+
+![Screen shot](https://raw.github.com/wiki/mikehibm/react-clock/screen.png)
 
